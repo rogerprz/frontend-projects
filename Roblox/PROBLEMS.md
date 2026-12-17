@@ -1,8 +1,12 @@
 # Practice checklist
 
+## Next interview: frontend system design
+
+**Start with the [system-design practice problems and checked sources](system-design/README.md), including the PDF’s three example prompts, Hello Interview, GreatFrontEnd, and relevant saved exercises. The coding practice below remains available for the later round.
+
 Practice React first, then vanilla JavaScript UI, utilities, and algorithms. Folder numbers match the study priority. Attempt the problem file before opening the reference.
 
-Current focus: **01. React Kanban board — in progress**. Work in [KanbanBoard.jsx](01-react-kanban-board/src/components/KanbanBoard.jsx); see the [workspace guide](01-react-kanban-board/README.md) for the API contract and next steps. Unchecked boxes mean completion has not been recorded.
+Earlier coding focus: **01. React Kanban board — in progress**. Work in [KanbanBoard.jsx](01-react-kanban-board/src/components/KanbanBoard.jsx); see the [workspace guide](01-react-kanban-board/README.md) for the API contract and next steps. Unchecked boxes mean completion has not been recorded.
 
 ## React UI and async state
 
