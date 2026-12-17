@@ -1,5 +1,9 @@
 # Roblox interview practice
 
+## Next interview: frontend system design
+
+**Start with the [system-design practice problems and checked sources](system-design/README.md), including the PDF’s three example prompts, Hello Interview, GreatFrontEnd, and relevant saved exercises. The coding practice below remains available for the later round.
+
 17 exercises prioritized for React and vanilla JavaScript practice. Folder numbers match the study order below. Start with the linked prompt in each folder. React exercises 01–05 and 17 each have a runnable React + Vite workspace with Solution and Practice views.
 
 [Notion study guide](https://app.notion.com/p/40c524cc147181788297fc091cc896ba?pvs=204)
@@ -40,9 +44,9 @@
 | 15  | 849. Maximize Distance to Closest Person | [problem.js](15-seat-distance/problem.js)        |
 | 16  | 1861. Rotating the Box                   | [problem.js](16-rotate-box/problem.js)           |
 
-## Current practice — 01. React Kanban board
+## Earlier coding practice — 01. React Kanban board
 
-Current focus: API-backed React state, component composition, and immutable task updates.
+Earlier coding focus: API-backed React state, component composition, and immutable task updates.
 
 - [Run instructions and progress](01-react-kanban-board/README.md)
 - [Exercise requirements](01-react-kanban-board/01-problem.jsx)
